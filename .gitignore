@@ -1,0 +1,8 @@
+.env
+.env.*
+*.key
+*.pem
+*.log
+media/
+backups/
+plex-data/
